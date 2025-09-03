@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тестирование pow</title>
+  
+  <!-- Стили Mocha -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mocha/3.2.0/mocha.css">
+  
+  <!-- Фреймворк Mocha -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mocha/3.2.0/mocha.js"></script>
+  <script>
+    mocha.setup('bdd'); // включаем стиль BDD
+  </script>
+
+  <!-- Chai -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chai/3.5.0/chai.js"></script>
+  <script>
+    const assert = chai.assert; // делаем assert глобальным
+  </script>
+</head>
+
+<body>
+  <!-- Контейнер для результатов тестов -->
+  <div id="mocha"></div>
+
+  <!-- Твой файл с функцией -->
+  <script src="file.js"></script>
+
+  <!-- Файл с тестами -->
+  <script src="test.js"></script>
+
+  <!-- Запуск тестов -->
+  <script>
+    mocha.run();
+  </script>
+</body>
+</html>
